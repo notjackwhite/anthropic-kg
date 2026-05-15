@@ -1,0 +1,3632 @@
+[
+  {
+    "from": "agents-and-tools--agent-skills--best-practices",
+    "to": "cap--agent-skills",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--agent-skills--enterprise",
+    "to": "cap--agent-skills",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--agent-skills--overview",
+    "to": "cap--agent-skills",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--agent-skills--quickstart",
+    "to": "cap--agent-skills",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--mcp-connector",
+    "to": "cap--mcp-connector",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--remote-mcp-servers",
+    "to": "cap--remote-mcp-servers",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--parallel-tool-use",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--server-tools",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--strict-tool-use",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--text-editor-tool",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-combinations",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-reference",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-runner",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-search-tool",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--web-fetch-tool",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "agents-and-tools--tool-use--web-search-tool",
+    "to": "cap--tool-use",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--adaptive-thinking",
+    "to": "cap--adaptive-thinking",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--batch-processing",
+    "to": "cap--batch-processing",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--citations",
+    "to": "cap--citations",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--claude-in-microsoft-foundry",
+    "to": "cap--claude-in-microsoft-foundry",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--claude-on-amazon-bedrock-legacy",
+    "to": "cap--claude-on-amazon-bedrock-legacy",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--claude-on-vertex-ai",
+    "to": "cap--claude-on-vertex-ai",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--claude-platform-on-aws",
+    "to": "cap--claude-platform-on-aws",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--compaction",
+    "to": "cap--compaction",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--context-editing",
+    "to": "cap--context-editing",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--context-windows",
+    "to": "cap--context-windows",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--effort",
+    "to": "cap--effort",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--embeddings",
+    "to": "cap--embeddings",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--extended-thinking",
+    "to": "cap--extended-thinking",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--fast-mode",
+    "to": "cap--fast-mode",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--files",
+    "to": "cap--files",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--handling-stop-reasons",
+    "to": "cap--handling-stop-reasons",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--multilingual-support",
+    "to": "cap--multilingual-support",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--overview",
+    "to": "cap--overview",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--pdf-support",
+    "to": "cap--pdf-support",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--prompt-caching",
+    "to": "cap--prompt-caching",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--search-results",
+    "to": "cap--search-results",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--skills-guide",
+    "to": "cap--skills-guide",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--streaming",
+    "to": "cap--streaming",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--structured-outputs",
+    "to": "cap--structured-outputs",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--task-budgets",
+    "to": "cap--task-budgets",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--token-counting",
+    "to": "cap--token-counting",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--vision",
+    "to": "cap--vision",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "build-with-claude--working-with-messages",
+    "to": "cap--working-with-messages",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "get-started",
+    "to": "cap--get-started",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "intro",
+    "to": "cap--intro",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--admin-api",
+    "to": "cap--admin-api",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--api-and-data-retention",
+    "to": "cap--api-and-data-retention",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--authentication",
+    "to": "cap--authentication",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--claude-code-analytics-api",
+    "to": "cap--claude-code-analytics-api",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--compliance-activity-feed",
+    "to": "cap--compliance-activity-feed",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--compliance-api",
+    "to": "cap--compliance-api",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--compliance-api-access",
+    "to": "cap--compliance-api-access",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--compliance-content-data",
+    "to": "cap--compliance-content-data",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--compliance-errors",
+    "to": "cap--compliance-errors",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--compliance-faq",
+    "to": "cap--compliance-faq",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--compliance-integration-patterns",
+    "to": "cap--compliance-integration-patterns",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--compliance-org-data",
+    "to": "cap--compliance-org-data",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--data-residency",
+    "to": "cap--data-residency",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--rate-limits-api",
+    "to": "cap--rate-limits-api",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--usage-cost-api",
+    "to": "cap--usage-cost-api",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--wif-providers--aws",
+    "to": "cap--wif-providers",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--wif-providers--azure",
+    "to": "cap--wif-providers",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--wif-providers--gcp",
+    "to": "cap--wif-providers",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--wif-providers--github-actions",
+    "to": "cap--wif-providers",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--wif-providers--kubernetes",
+    "to": "cap--wif-providers",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--wif-providers--okta",
+    "to": "cap--wif-providers",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--wif-providers--spiffe",
+    "to": "cap--wif-providers",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--wif-reference",
+    "to": "cap--wif-reference",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--workload-identity-federation",
+    "to": "cap--workload-identity-federation",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "manage-claude--workspaces",
+    "to": "cap--workspaces",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--agent-setup",
+    "to": "cap--agent-setup",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--cloud-containers",
+    "to": "cap--cloud-containers",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--define-outcomes",
+    "to": "cap--define-outcomes",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--dreams",
+    "to": "cap--dreams",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--environments",
+    "to": "cap--environments",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--events-and-streaming",
+    "to": "cap--events-and-streaming",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--files",
+    "to": "cap--files",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--github",
+    "to": "cap--github",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--mcp-connector",
+    "to": "cap--mcp-connector",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--memory",
+    "to": "cap--memory",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--multi-agent",
+    "to": "cap--multi-agent",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--onboarding",
+    "to": "cap--onboarding",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--overview",
+    "to": "cap--overview",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--permission-policies",
+    "to": "cap--permission-policies",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--quickstart",
+    "to": "cap--quickstart",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--sessions",
+    "to": "cap--sessions",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--skills",
+    "to": "cap--skills",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--tools",
+    "to": "cap--tools",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--vaults",
+    "to": "cap--vaults",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "managed-agents--webhooks",
+    "to": "cap--webhooks",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "test-and-evaluate--strengthen-guardrails--handle-streaming-refusals",
+    "to": "cap--strengthen-guardrails",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "to": "cap--claude-in-amazon-bedrock",
+    "predicate": "PART_OF"
+  },
+  {
+    "from": "cookbook--capabilities",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "cookbook--claude-agent-sdk",
+    "to": "cap--agent-skills",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "cookbook--coding",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "cookbook--extended-thinking",
+    "to": "cap--extended-thinking",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "cookbook--finetuning",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "cookbook--managed-agents",
+    "to": "cap--multi-agent",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "cookbook--misc",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "cookbook--multimodal",
+    "to": "cap--pdf-support",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "cookbook--observability",
+    "to": "cap--admin-api",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "cookbook--patterns",
+    "to": "cap--multi-agent",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "cookbook--skills-notebooks",
+    "to": "cap--skills-guide",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "cookbook--third-party",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "cookbook--tool-evaluation",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "cookbook--tool-use",
+    "to": "cap--tool-use",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "repo--ConstitutionalHarmlessnessPaper",
+    "to": "cap--intro",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--PySvelte",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--anthropic-cli",
+    "to": "cap--get-started",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--anthropic-retrieval-demo",
+    "to": "cap--tool-use",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--anthropic-sdk-csharp",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--anthropic-sdk-go",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--anthropic-sdk-java",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--anthropic-sdk-php",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--anthropic-sdk-python",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--anthropic-sdk-ruby",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--anthropic-sdk-typescript",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--anthropic-tokenizer-typescript",
+    "to": "cap--token-counting",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--anthropic-tools",
+    "to": "cap--tool-use",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--buffa",
+    "to": "cap--streaming",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-agent-sdk-demos",
+    "to": "cap--multi-agent",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-agent-sdk-python",
+    "to": "cap--multi-agent",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-agent-sdk-python",
+    "to": "cap--agent-skills",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-agent-sdk-typescript",
+    "to": "cap--multi-agent",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-agent-sdk-typescript",
+    "to": "cap--agent-skills",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-ai-mcp",
+    "to": "cap--mcp-connector",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-ai-mcp",
+    "to": "cap--remote-mcp-servers",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-code",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-code-action",
+    "to": "cap--github",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-code-base-action",
+    "to": "cap--github",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-code-monitoring-guide",
+    "to": "cap--admin-api",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-code-security-review",
+    "to": "cap--strengthen-guardrails",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-cookbooks",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-desktop-buddy",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-for-legal",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-plugins-official",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claude-quickstarts",
+    "to": "cap--get-started",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--claudes-c-compiler",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--connect-rust",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--courses",
+    "to": "cap--get-started",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--cwc-long-running-agents",
+    "to": "cap--multi-agent",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--cwc-workshops",
+    "to": "cap--get-started",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--devcontainer-features",
+    "to": "cap--environments",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--evals",
+    "to": "cap--strengthen-guardrails",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--financial-services",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--github-mcp-server",
+    "to": "cap--mcp-connector",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--healthcare",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--hh-rlhf",
+    "to": "cap--intro",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--knowledge-work-plugins",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--life-sciences",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--original_performance_takehome",
+    "to": "cap--intro",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--political-neutrality-eval",
+    "to": "cap--strengthen-guardrails",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--prompt-eng-interactive-tutorial",
+    "to": "cap--overview",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--skills",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--sleeper-agents-paper",
+    "to": "cap--intro",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "repo--toy-models-of-superposition",
+    "to": "cap--intro",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "course--ai-capabilities-and-limitations",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--ai-fluency-framework-and-foundations",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--ai-fluency-for-educators",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--ai-fluency-for-nonprofits",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--ai-fluency-for-small-businesses",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--ai-fluency-for-students",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--building-with-the-claude-api",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--claude-101",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--claude-code-101",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--claude-code-in-action",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--claude-with-amazon-bedrock",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--claude-with-google-cloud-vertex-ai",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--introduction-to-agent-skills",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--introduction-to-claude-cowork",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--introduction-to-model-context-protocol",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--introduction-to-subagents",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--mcp-advanced-topics",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "course--teaching-ai-fluency",
+    "to": "cap--get-started",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--00-tutorial-how-to",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--01-basic-prompt-structure",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--02-being-clear-and-direct",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--03-assigning-roles-role-prompting",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--04-separating-data-and-instructions",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--05-formatting-output-and-speaking-for-claude",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--06-precognition-thinking-step-by-step",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--07-using-examples--few-shot-prompting",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--07-using-examples-few-shot-prompting",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--08-avoiding-hallucinations",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--09-complex-prompts-from-scratch",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--10-1-appendix-chaining-prompts",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--10-2-appendix-tool-use",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--10-3-appendix-search---retrieval",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--10-1-appendix-chaining-prompts",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--10-2-appendix-tool-use",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--10-3-appendix-empirical-performance-eval",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--10-3-appendix-empirical-performance-evaluations",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "tutorial--10-4-appendix-search-and-retrieval",
+    "to": "cap--overview",
+    "predicate": "ILLUSTRATES"
+  },
+  {
+    "from": "skill--algorithmic-art",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--brand-guidelines",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--canvas-design",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--claude-api",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--doc-coauthoring",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--docx",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--frontend-design",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--internal-comms",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--mcp-builder",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--pdf",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--pptx",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--skill-creator",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--slack-gif-creator",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--theme-factory",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--web-artifacts-builder",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--webapp-testing",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "skill--xlsx",
+    "to": "cap--skills-guide",
+    "predicate": "IMPLEMENTS"
+  },
+  {
+    "from": "agents-and-tools--agent-skills--best-practices",
+    "to": "agents-and-tools--agent-skills--enterprise",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--agent-skills--best-practices",
+    "to": "agents-and-tools--agent-skills--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--agent-skills--best-practices",
+    "to": "agents-and-tools--agent-skills--quickstart",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--agent-skills--enterprise",
+    "to": "agents-and-tools--agent-skills--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--agent-skills--enterprise",
+    "to": "agents-and-tools--agent-skills--quickstart",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--agent-skills--overview",
+    "to": "agents-and-tools--agent-skills--quickstart",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--mcp-connector",
+    "to": "managed-agents--mcp-connector",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--bash-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--code-execution-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--computer-use-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--define-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--handle-tool-calls",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--how-tool-use-works",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--manage-tool-context",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--memory-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--parallel-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--advisor-tool",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--code-execution-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--computer-use-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--define-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--handle-tool-calls",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--how-tool-use-works",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--manage-tool-context",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--memory-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--parallel-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--bash-tool",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--code-execution-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--computer-use-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--define-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--handle-tool-calls",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--how-tool-use-works",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--manage-tool-context",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--memory-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--parallel-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--computer-use-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--define-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--handle-tool-calls",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--how-tool-use-works",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--manage-tool-context",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--memory-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--parallel-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--code-execution-tool",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--define-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--handle-tool-calls",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--how-tool-use-works",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--manage-tool-context",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--memory-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--parallel-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--computer-use-tool",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--handle-tool-calls",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--how-tool-use-works",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--manage-tool-context",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--memory-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--parallel-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--define-tools",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--handle-tool-calls",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--how-tool-use-works",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--manage-tool-context",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--memory-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--parallel-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--how-tool-use-works",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--manage-tool-context",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--memory-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--parallel-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--handle-tool-calls",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--manage-tool-context",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--memory-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--parallel-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--how-tool-use-works",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--memory-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--parallel-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--manage-tool-context",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--parallel-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--memory-tool",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "agents-and-tools--tool-use--parallel-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--overview",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--parallel-tool-use",
+    "to": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--parallel-tool-use",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--parallel-tool-use",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--parallel-tool-use",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--parallel-tool-use",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--parallel-tool-use",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--parallel-tool-use",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--parallel-tool-use",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--parallel-tool-use",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--parallel-tool-use",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--parallel-tool-use",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--parallel-tool-use",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "to": "agents-and-tools--tool-use--server-tools",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--server-tools",
+    "to": "agents-and-tools--tool-use--strict-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--server-tools",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--server-tools",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--server-tools",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--server-tools",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--server-tools",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--server-tools",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--server-tools",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--server-tools",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--server-tools",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--strict-tool-use",
+    "to": "agents-and-tools--tool-use--text-editor-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--strict-tool-use",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--strict-tool-use",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--strict-tool-use",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--strict-tool-use",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--strict-tool-use",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--strict-tool-use",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--strict-tool-use",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--strict-tool-use",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--text-editor-tool",
+    "to": "agents-and-tools--tool-use--tool-combinations",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--text-editor-tool",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--text-editor-tool",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--text-editor-tool",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--text-editor-tool",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--text-editor-tool",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--text-editor-tool",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--text-editor-tool",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-combinations",
+    "to": "agents-and-tools--tool-use--tool-reference",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-combinations",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-combinations",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-combinations",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-combinations",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-combinations",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-combinations",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-reference",
+    "to": "agents-and-tools--tool-use--tool-runner",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-reference",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-reference",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-reference",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-reference",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-reference",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-runner",
+    "to": "agents-and-tools--tool-use--tool-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-runner",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-runner",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-runner",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-runner",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-search-tool",
+    "to": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-search-tool",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-search-tool",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-search-tool",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "to": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "to": "agents-and-tools--tool-use--web-fetch-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "agents-and-tools--tool-use--web-fetch-tool",
+    "to": "agents-and-tools--tool-use--web-search-tool",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--claude-in-amazon-bedrock",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "to": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "to": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--files",
+    "to": "managed-agents--files",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "build-with-claude--overview",
+    "to": "managed-agents--overview",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--aws",
+    "to": "manage-claude--wif-providers--azure",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--aws",
+    "to": "manage-claude--wif-providers--gcp",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--aws",
+    "to": "manage-claude--wif-providers--github-actions",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--aws",
+    "to": "manage-claude--wif-providers--kubernetes",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--aws",
+    "to": "manage-claude--wif-providers--okta",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--aws",
+    "to": "manage-claude--wif-providers--spiffe",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--azure",
+    "to": "manage-claude--wif-providers--gcp",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--azure",
+    "to": "manage-claude--wif-providers--github-actions",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--azure",
+    "to": "manage-claude--wif-providers--kubernetes",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--azure",
+    "to": "manage-claude--wif-providers--okta",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--azure",
+    "to": "manage-claude--wif-providers--spiffe",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--gcp",
+    "to": "manage-claude--wif-providers--github-actions",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--gcp",
+    "to": "manage-claude--wif-providers--kubernetes",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--gcp",
+    "to": "manage-claude--wif-providers--okta",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--gcp",
+    "to": "manage-claude--wif-providers--spiffe",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--github-actions",
+    "to": "manage-claude--wif-providers--kubernetes",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--github-actions",
+    "to": "manage-claude--wif-providers--okta",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--github-actions",
+    "to": "manage-claude--wif-providers--spiffe",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--kubernetes",
+    "to": "manage-claude--wif-providers--okta",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--kubernetes",
+    "to": "manage-claude--wif-providers--spiffe",
+    "predicate": "SIBLING"
+  },
+  {
+    "from": "manage-claude--wif-providers--okta",
+    "to": "manage-claude--wif-providers--spiffe",
+    "predicate": "SIBLING"
+  }
+]

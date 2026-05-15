@@ -1,0 +1,2739 @@
+[
+  {
+    "id": "cap--agent-skills",
+    "type": "Capability",
+    "label": "Agent Skills",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--agent-skills--best-practices",
+    "type": "Resource",
+    "label": "Skill authoring best practices",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--agent-skills--best-practices/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices",
+    "capability": "cap--agent-skills",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--agent-skills--enterprise",
+    "type": "Resource",
+    "label": "Skills for enterprise",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--agent-skills--enterprise/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/enterprise",
+    "capability": "cap--agent-skills",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--agent-skills--overview",
+    "type": "Resource",
+    "label": "Agent Skills",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--agent-skills--overview/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+    "capability": "cap--agent-skills",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--agent-skills--quickstart",
+    "type": "Resource",
+    "label": "Get started with Agent Skills in the API",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--agent-skills--quickstart/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/quickstart",
+    "capability": "cap--agent-skills",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--mcp-connector",
+    "type": "Capability",
+    "label": "Mcp Connector",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--mcp-connector",
+    "type": "Resource",
+    "label": "MCP connector",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--mcp-connector/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector",
+    "capability": "cap--mcp-connector",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--remote-mcp-servers",
+    "type": "Capability",
+    "label": "Remote Mcp Servers",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--remote-mcp-servers",
+    "type": "Resource",
+    "label": "Remote MCP servers",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--remote-mcp-servers/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/remote-mcp-servers",
+    "capability": "cap--remote-mcp-servers",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--tool-use",
+    "type": "Capability",
+    "label": "Tool Use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--advisor-tool",
+    "type": "Resource",
+    "label": "Advisor tool",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--advisor-tool/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--bash-tool",
+    "type": "Resource",
+    "label": "Bash tool",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--bash-tool/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/bash-tool",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--build-a-tool-using-agent",
+    "type": "Resource",
+    "label": "Tutorial: Build a tool-using agent",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--build-a-tool-using-agent/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/build-a-tool-using-agent",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--code-execution-tool",
+    "type": "Resource",
+    "label": "Code execution tool",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--code-execution-tool/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--computer-use-tool",
+    "type": "Resource",
+    "label": "Computer use tool",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--computer-use-tool/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--define-tools",
+    "type": "Resource",
+    "label": "Define tools",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--define-tools/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--fine-grained-tool-streaming",
+    "type": "Resource",
+    "label": "Fine-grained tool streaming",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--fine-grained-tool-streaming/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/fine-grained-tool-streaming",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--handle-tool-calls",
+    "type": "Resource",
+    "label": "Handle tool calls",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--handle-tool-calls/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--how-tool-use-works",
+    "type": "Resource",
+    "label": "How tool use works",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--how-tool-use-works/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--manage-tool-context",
+    "type": "Resource",
+    "label": "Manage tool context",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--manage-tool-context/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/manage-tool-context",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--memory-tool",
+    "type": "Resource",
+    "label": "Memory tool",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--memory-tool/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/memory-tool",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--overview",
+    "type": "Resource",
+    "label": "Tool use with Claude",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--overview/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--parallel-tool-use",
+    "type": "Resource",
+    "label": "Parallel tool use",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--parallel-tool-use/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--programmatic-tool-calling",
+    "type": "Resource",
+    "label": "Programmatic tool calling",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--programmatic-tool-calling/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--server-tools",
+    "type": "Resource",
+    "label": "Server tools",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--server-tools/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/server-tools",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--strict-tool-use",
+    "type": "Resource",
+    "label": "Strict tool use",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--strict-tool-use/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--text-editor-tool",
+    "type": "Resource",
+    "label": "Text editor tool",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--text-editor-tool/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/text-editor-tool",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--tool-combinations",
+    "type": "Resource",
+    "label": "Tool combinations",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--tool-combinations/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-combinations",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--tool-reference",
+    "type": "Resource",
+    "label": "Tool reference",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--tool-reference/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-reference",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--tool-runner",
+    "type": "Resource",
+    "label": "Tool Runner (SDK)",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--tool-runner/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-runner",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--tool-search-tool",
+    "type": "Resource",
+    "label": "Tool search tool",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--tool-search-tool/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-search-tool",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--tool-use-with-prompt-caching",
+    "type": "Resource",
+    "label": "Tool use with prompt caching",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--tool-use-with-prompt-caching/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--troubleshooting-tool-use",
+    "type": "Resource",
+    "label": "Troubleshooting tool use",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--troubleshooting-tool-use/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/troubleshooting-tool-use",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--web-fetch-tool",
+    "type": "Resource",
+    "label": "Web fetch tool",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--web-fetch-tool/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "agents-and-tools--tool-use--web-search-tool",
+    "type": "Resource",
+    "label": "Web search tool",
+    "local_path": "anthropic_resources/api_docs/agents-and-tools--tool-use--web-search-tool/content.md",
+    "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool",
+    "capability": "cap--tool-use",
+    "section": "Agents & Tools",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--adaptive-thinking",
+    "type": "Capability",
+    "label": "Adaptive Thinking",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--adaptive-thinking",
+    "type": "Resource",
+    "label": "Adaptive thinking",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--adaptive-thinking/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking",
+    "capability": "cap--adaptive-thinking",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--batch-processing",
+    "type": "Capability",
+    "label": "Batch Processing",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--batch-processing",
+    "type": "Resource",
+    "label": "Batch processing",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--batch-processing/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/batch-processing",
+    "capability": "cap--batch-processing",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--citations",
+    "type": "Capability",
+    "label": "Citations",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--citations",
+    "type": "Resource",
+    "label": "Citations",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--citations/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/citations",
+    "capability": "cap--citations",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--claude-in-amazon-bedrock",
+    "type": "Capability",
+    "label": "Claude In Amazon Bedrock",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--claude-in-amazon-bedrock",
+    "type": "Resource",
+    "label": "Claude in Amazon Bedrock",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--claude-in-amazon-bedrock/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--claude-in-microsoft-foundry",
+    "type": "Capability",
+    "label": "Claude In Microsoft Foundry",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--claude-in-microsoft-foundry",
+    "type": "Resource",
+    "label": "Claude in Microsoft Foundry",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--claude-in-microsoft-foundry/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/claude-in-microsoft-foundry",
+    "capability": "cap--claude-in-microsoft-foundry",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--claude-on-amazon-bedrock-legacy",
+    "type": "Capability",
+    "label": "Claude On Amazon Bedrock Legacy",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--claude-on-amazon-bedrock-legacy",
+    "type": "Resource",
+    "label": "Claude on Amazon Bedrock (legacy)",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--claude-on-amazon-bedrock-legacy/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/claude-on-amazon-bedrock-legacy",
+    "capability": "cap--claude-on-amazon-bedrock-legacy",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--claude-on-vertex-ai",
+    "type": "Capability",
+    "label": "Claude On Vertex Ai",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--claude-on-vertex-ai",
+    "type": "Resource",
+    "label": "Claude on Vertex AI",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--claude-on-vertex-ai/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/claude-on-vertex-ai",
+    "capability": "cap--claude-on-vertex-ai",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--claude-platform-on-aws",
+    "type": "Capability",
+    "label": "Claude Platform On Aws",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--claude-platform-on-aws",
+    "type": "Resource",
+    "label": "Claude Platform on AWS",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--claude-platform-on-aws/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws",
+    "capability": "cap--claude-platform-on-aws",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--compaction",
+    "type": "Capability",
+    "label": "Compaction",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--compaction",
+    "type": "Resource",
+    "label": "Compaction",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--compaction/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/compaction",
+    "capability": "cap--compaction",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--context-editing",
+    "type": "Capability",
+    "label": "Context Editing",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--context-editing",
+    "type": "Resource",
+    "label": "Context editing",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--context-editing/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/context-editing",
+    "capability": "cap--context-editing",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--context-windows",
+    "type": "Capability",
+    "label": "Context Windows",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--context-windows",
+    "type": "Resource",
+    "label": "Context windows",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--context-windows/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+    "capability": "cap--context-windows",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--effort",
+    "type": "Capability",
+    "label": "Effort",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--effort",
+    "type": "Resource",
+    "label": "Effort",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--effort/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+    "capability": "cap--effort",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--embeddings",
+    "type": "Capability",
+    "label": "Embeddings",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--embeddings",
+    "type": "Resource",
+    "label": "Embeddings",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--embeddings/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/embeddings",
+    "capability": "cap--embeddings",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--extended-thinking",
+    "type": "Capability",
+    "label": "Extended Thinking",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--extended-thinking",
+    "type": "Resource",
+    "label": "Building with extended thinking",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--extended-thinking/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking",
+    "capability": "cap--extended-thinking",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--fast-mode",
+    "type": "Capability",
+    "label": "Fast Mode",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--fast-mode",
+    "type": "Resource",
+    "label": "Fast mode (beta: research preview)",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--fast-mode/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/fast-mode",
+    "capability": "cap--fast-mode",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--files",
+    "type": "Capability",
+    "label": "Files",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--files",
+    "type": "Resource",
+    "label": "Files API",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--files/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/files",
+    "capability": "cap--files",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--handling-stop-reasons",
+    "type": "Capability",
+    "label": "Handling Stop Reasons",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--handling-stop-reasons",
+    "type": "Resource",
+    "label": "Handling stop reasons",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--handling-stop-reasons/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons",
+    "capability": "cap--handling-stop-reasons",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--multilingual-support",
+    "type": "Capability",
+    "label": "Multilingual Support",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--multilingual-support",
+    "type": "Resource",
+    "label": "Multilingual support",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--multilingual-support/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/multilingual-support",
+    "capability": "cap--multilingual-support",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--overview",
+    "type": "Capability",
+    "label": "Overview",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--overview",
+    "type": "Resource",
+    "label": "Features overview",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--overview/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/overview",
+    "capability": "cap--overview",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--pdf-support",
+    "type": "Capability",
+    "label": "Pdf Support",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--pdf-support",
+    "type": "Resource",
+    "label": "PDF support",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--pdf-support/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/pdf-support",
+    "capability": "cap--pdf-support",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--prompt-caching",
+    "type": "Capability",
+    "label": "Prompt Caching",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--prompt-caching",
+    "type": "Resource",
+    "label": "Prompt caching",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--prompt-caching/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+    "capability": "cap--prompt-caching",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--search-results",
+    "type": "Capability",
+    "label": "Search Results",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--search-results",
+    "type": "Resource",
+    "label": "Search results",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--search-results/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/search-results",
+    "capability": "cap--search-results",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--skills-guide",
+    "type": "Capability",
+    "label": "Skills Guide",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--skills-guide",
+    "type": "Resource",
+    "label": "Using Agent Skills with the API",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--skills-guide/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/skills-guide",
+    "capability": "cap--skills-guide",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--streaming",
+    "type": "Capability",
+    "label": "Streaming",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--streaming",
+    "type": "Resource",
+    "label": "Streaming messages",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--streaming/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+    "capability": "cap--streaming",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--structured-outputs",
+    "type": "Capability",
+    "label": "Structured Outputs",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--structured-outputs",
+    "type": "Resource",
+    "label": "Structured outputs",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--structured-outputs/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+    "capability": "cap--structured-outputs",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--task-budgets",
+    "type": "Capability",
+    "label": "Task Budgets",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--task-budgets",
+    "type": "Resource",
+    "label": "Task budgets",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--task-budgets/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/task-budgets",
+    "capability": "cap--task-budgets",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--token-counting",
+    "type": "Capability",
+    "label": "Token Counting",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--token-counting",
+    "type": "Resource",
+    "label": "Token counting",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--token-counting/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/token-counting",
+    "capability": "cap--token-counting",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--vision",
+    "type": "Capability",
+    "label": "Vision",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--vision",
+    "type": "Resource",
+    "label": "Vision",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--vision/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/vision",
+    "capability": "cap--vision",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--working-with-messages",
+    "type": "Capability",
+    "label": "Working With Messages",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "build-with-claude--working-with-messages",
+    "type": "Resource",
+    "label": "Using the Messages API",
+    "local_path": "anthropic_resources/api_docs/build-with-claude--working-with-messages/content.md",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/working-with-messages",
+    "capability": "cap--working-with-messages",
+    "section": "Build with Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--get-started",
+    "type": "Capability",
+    "label": "Get Started",
+    "section": "Get Started",
+    "source": "api_docs"
+  },
+  {
+    "id": "get-started",
+    "type": "Resource",
+    "label": "Get started with Claude",
+    "local_path": "anthropic_resources/api_docs/get-started/content.md",
+    "url": "https://platform.claude.com/docs/en/get-started",
+    "capability": "cap--get-started",
+    "section": "Get Started",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--intro",
+    "type": "Capability",
+    "label": "Intro",
+    "section": "Intro",
+    "source": "api_docs"
+  },
+  {
+    "id": "intro",
+    "type": "Resource",
+    "label": "Intro to Claude",
+    "local_path": "anthropic_resources/api_docs/intro/content.md",
+    "url": "https://platform.claude.com/docs/en/intro",
+    "capability": "cap--intro",
+    "section": "Intro",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--admin-api",
+    "type": "Capability",
+    "label": "Admin Api",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--admin-api",
+    "type": "Resource",
+    "label": "Admin API",
+    "local_path": "anthropic_resources/api_docs/manage-claude--admin-api/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/admin-api",
+    "capability": "cap--admin-api",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--api-and-data-retention",
+    "type": "Capability",
+    "label": "Api And Data Retention",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--api-and-data-retention",
+    "type": "Resource",
+    "label": "API and data retention",
+    "local_path": "anthropic_resources/api_docs/manage-claude--api-and-data-retention/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
+    "capability": "cap--api-and-data-retention",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--authentication",
+    "type": "Capability",
+    "label": "Authentication",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--authentication",
+    "type": "Resource",
+    "label": "Authentication",
+    "local_path": "anthropic_resources/api_docs/manage-claude--authentication/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/authentication",
+    "capability": "cap--authentication",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--claude-code-analytics-api",
+    "type": "Capability",
+    "label": "Claude Code Analytics Api",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--claude-code-analytics-api",
+    "type": "Resource",
+    "label": "Claude Code Analytics API",
+    "local_path": "anthropic_resources/api_docs/manage-claude--claude-code-analytics-api/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/claude-code-analytics-api",
+    "capability": "cap--claude-code-analytics-api",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--compliance-activity-feed",
+    "type": "Capability",
+    "label": "Compliance Activity Feed",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--compliance-activity-feed",
+    "type": "Resource",
+    "label": "Query the Activity Feed",
+    "local_path": "anthropic_resources/api_docs/manage-claude--compliance-activity-feed/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/compliance-activity-feed",
+    "capability": "cap--compliance-activity-feed",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--compliance-api",
+    "type": "Capability",
+    "label": "Compliance Api",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--compliance-api",
+    "type": "Resource",
+    "label": "Compliance API",
+    "local_path": "anthropic_resources/api_docs/manage-claude--compliance-api/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/compliance-api",
+    "capability": "cap--compliance-api",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--compliance-api-access",
+    "type": "Capability",
+    "label": "Compliance Api Access",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--compliance-api-access",
+    "type": "Resource",
+    "label": "Get access to the Compliance API",
+    "local_path": "anthropic_resources/api_docs/manage-claude--compliance-api-access/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/compliance-api-access",
+    "capability": "cap--compliance-api-access",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--compliance-content-data",
+    "type": "Capability",
+    "label": "Compliance Content Data",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--compliance-content-data",
+    "type": "Resource",
+    "label": "Retrieve and delete chats, files, and projects",
+    "local_path": "anthropic_resources/api_docs/manage-claude--compliance-content-data/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/compliance-content-data",
+    "capability": "cap--compliance-content-data",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--compliance-errors",
+    "type": "Capability",
+    "label": "Compliance Errors",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--compliance-errors",
+    "type": "Resource",
+    "label": "Handle Compliance API errors",
+    "local_path": "anthropic_resources/api_docs/manage-claude--compliance-errors/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/compliance-errors",
+    "capability": "cap--compliance-errors",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--compliance-faq",
+    "type": "Capability",
+    "label": "Compliance Faq",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--compliance-faq",
+    "type": "Resource",
+    "label": "Compliance API FAQ",
+    "local_path": "anthropic_resources/api_docs/manage-claude--compliance-faq/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/compliance-faq",
+    "capability": "cap--compliance-faq",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--compliance-integration-patterns",
+    "type": "Capability",
+    "label": "Compliance Integration Patterns",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--compliance-integration-patterns",
+    "type": "Resource",
+    "label": "Design your compliance integration",
+    "local_path": "anthropic_resources/api_docs/manage-claude--compliance-integration-patterns/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/compliance-integration-patterns",
+    "capability": "cap--compliance-integration-patterns",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--compliance-org-data",
+    "type": "Capability",
+    "label": "Compliance Org Data",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--compliance-org-data",
+    "type": "Resource",
+    "label": "List organizations, users, roles, and groups",
+    "local_path": "anthropic_resources/api_docs/manage-claude--compliance-org-data/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/compliance-org-data",
+    "capability": "cap--compliance-org-data",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--data-residency",
+    "type": "Capability",
+    "label": "Data Residency",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--data-residency",
+    "type": "Resource",
+    "label": "Data residency",
+    "local_path": "anthropic_resources/api_docs/manage-claude--data-residency/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/data-residency",
+    "capability": "cap--data-residency",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--rate-limits-api",
+    "type": "Capability",
+    "label": "Rate Limits Api",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--rate-limits-api",
+    "type": "Resource",
+    "label": "Rate Limits API",
+    "local_path": "anthropic_resources/api_docs/manage-claude--rate-limits-api/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/rate-limits-api",
+    "capability": "cap--rate-limits-api",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--usage-cost-api",
+    "type": "Capability",
+    "label": "Usage Cost Api",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--usage-cost-api",
+    "type": "Resource",
+    "label": "Usage and Cost API",
+    "local_path": "anthropic_resources/api_docs/manage-claude--usage-cost-api/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/usage-cost-api",
+    "capability": "cap--usage-cost-api",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--wif-providers",
+    "type": "Capability",
+    "label": "Wif Providers",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--wif-providers--aws",
+    "type": "Resource",
+    "label": "Use WIF with AWS",
+    "local_path": "anthropic_resources/api_docs/manage-claude--wif-providers--aws/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/wif-providers/aws",
+    "capability": "cap--wif-providers",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--wif-providers--azure",
+    "type": "Resource",
+    "label": "Use WIF with Microsoft Azure",
+    "local_path": "anthropic_resources/api_docs/manage-claude--wif-providers--azure/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/wif-providers/azure",
+    "capability": "cap--wif-providers",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--wif-providers--gcp",
+    "type": "Resource",
+    "label": "Use WIF with Google Cloud",
+    "local_path": "anthropic_resources/api_docs/manage-claude--wif-providers--gcp/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/wif-providers/gcp",
+    "capability": "cap--wif-providers",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--wif-providers--github-actions",
+    "type": "Resource",
+    "label": "Use WIF with GitHub Actions",
+    "local_path": "anthropic_resources/api_docs/manage-claude--wif-providers--github-actions/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/wif-providers/github-actions",
+    "capability": "cap--wif-providers",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--wif-providers--kubernetes",
+    "type": "Resource",
+    "label": "Use WIF with Kubernetes",
+    "local_path": "anthropic_resources/api_docs/manage-claude--wif-providers--kubernetes/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/wif-providers/kubernetes",
+    "capability": "cap--wif-providers",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--wif-providers--okta",
+    "type": "Resource",
+    "label": "Use WIF with Okta",
+    "local_path": "anthropic_resources/api_docs/manage-claude--wif-providers--okta/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/wif-providers/okta",
+    "capability": "cap--wif-providers",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--wif-providers--spiffe",
+    "type": "Resource",
+    "label": "Use WIF with SPIFFE",
+    "local_path": "anthropic_resources/api_docs/manage-claude--wif-providers--spiffe/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/wif-providers/spiffe",
+    "capability": "cap--wif-providers",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--wif-reference",
+    "type": "Capability",
+    "label": "Wif Reference",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--wif-reference",
+    "type": "Resource",
+    "label": "WIF reference",
+    "local_path": "anthropic_resources/api_docs/manage-claude--wif-reference/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/wif-reference",
+    "capability": "cap--wif-reference",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--workload-identity-federation",
+    "type": "Capability",
+    "label": "Workload Identity Federation",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--workload-identity-federation",
+    "type": "Resource",
+    "label": "Workload Identity Federation",
+    "local_path": "anthropic_resources/api_docs/manage-claude--workload-identity-federation/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/workload-identity-federation",
+    "capability": "cap--workload-identity-federation",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--workspaces",
+    "type": "Capability",
+    "label": "Workspaces",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "manage-claude--workspaces",
+    "type": "Resource",
+    "label": "Workspaces",
+    "local_path": "anthropic_resources/api_docs/manage-claude--workspaces/content.md",
+    "url": "https://platform.claude.com/docs/en/manage-claude/workspaces",
+    "capability": "cap--workspaces",
+    "section": "Manage Claude",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--agent-setup",
+    "type": "Capability",
+    "label": "Agent Setup",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--agent-setup",
+    "type": "Resource",
+    "label": "Define your agent",
+    "local_path": "anthropic_resources/api_docs/managed-agents--agent-setup/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/agent-setup",
+    "capability": "cap--agent-setup",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--cloud-containers",
+    "type": "Capability",
+    "label": "Cloud Containers",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--cloud-containers",
+    "type": "Resource",
+    "label": "Container reference",
+    "local_path": "anthropic_resources/api_docs/managed-agents--cloud-containers/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/cloud-containers",
+    "capability": "cap--cloud-containers",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--define-outcomes",
+    "type": "Capability",
+    "label": "Define Outcomes",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--define-outcomes",
+    "type": "Resource",
+    "label": "Define outcomes",
+    "local_path": "anthropic_resources/api_docs/managed-agents--define-outcomes/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/define-outcomes",
+    "capability": "cap--define-outcomes",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--dreams",
+    "type": "Capability",
+    "label": "Dreams",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--dreams",
+    "type": "Resource",
+    "label": "Dreams",
+    "local_path": "anthropic_resources/api_docs/managed-agents--dreams/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/dreams",
+    "capability": "cap--dreams",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--environments",
+    "type": "Capability",
+    "label": "Environments",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--environments",
+    "type": "Resource",
+    "label": "Cloud environment setup",
+    "local_path": "anthropic_resources/api_docs/managed-agents--environments/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/environments",
+    "capability": "cap--environments",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--events-and-streaming",
+    "type": "Capability",
+    "label": "Events And Streaming",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--events-and-streaming",
+    "type": "Resource",
+    "label": "Session event stream",
+    "local_path": "anthropic_resources/api_docs/managed-agents--events-and-streaming/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/events-and-streaming",
+    "capability": "cap--events-and-streaming",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--files",
+    "type": "Resource",
+    "label": "Adding files",
+    "local_path": "anthropic_resources/api_docs/managed-agents--files/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/files",
+    "capability": "cap--files",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--github",
+    "type": "Capability",
+    "label": "Github",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--github",
+    "type": "Resource",
+    "label": "Accessing GitHub",
+    "local_path": "anthropic_resources/api_docs/managed-agents--github/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/github",
+    "capability": "cap--github",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--mcp-connector",
+    "type": "Resource",
+    "label": "MCP connector",
+    "local_path": "anthropic_resources/api_docs/managed-agents--mcp-connector/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/mcp-connector",
+    "capability": "cap--mcp-connector",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--memory",
+    "type": "Capability",
+    "label": "Memory",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--memory",
+    "type": "Resource",
+    "label": "Using agent memory",
+    "local_path": "anthropic_resources/api_docs/managed-agents--memory/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/memory",
+    "capability": "cap--memory",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--multi-agent",
+    "type": "Capability",
+    "label": "Multi Agent",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--multi-agent",
+    "type": "Resource",
+    "label": "Multiagent sessions",
+    "local_path": "anthropic_resources/api_docs/managed-agents--multi-agent/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/multi-agent",
+    "capability": "cap--multi-agent",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--onboarding",
+    "type": "Capability",
+    "label": "Onboarding",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--onboarding",
+    "type": "Resource",
+    "label": "Prototype in Console",
+    "local_path": "anthropic_resources/api_docs/managed-agents--onboarding/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/onboarding",
+    "capability": "cap--onboarding",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--overview",
+    "type": "Resource",
+    "label": "Claude Managed Agents overview",
+    "local_path": "anthropic_resources/api_docs/managed-agents--overview/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/overview",
+    "capability": "cap--overview",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--permission-policies",
+    "type": "Capability",
+    "label": "Permission Policies",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--permission-policies",
+    "type": "Resource",
+    "label": "Permission policies",
+    "local_path": "anthropic_resources/api_docs/managed-agents--permission-policies/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/permission-policies",
+    "capability": "cap--permission-policies",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--quickstart",
+    "type": "Capability",
+    "label": "Quickstart",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--quickstart",
+    "type": "Resource",
+    "label": "Get started with Claude Managed Agents",
+    "local_path": "anthropic_resources/api_docs/managed-agents--quickstart/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/quickstart",
+    "capability": "cap--quickstart",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--sessions",
+    "type": "Capability",
+    "label": "Sessions",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--sessions",
+    "type": "Resource",
+    "label": "Start a session",
+    "local_path": "anthropic_resources/api_docs/managed-agents--sessions/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/sessions",
+    "capability": "cap--sessions",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--skills",
+    "type": "Capability",
+    "label": "Skills",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--skills",
+    "type": "Resource",
+    "label": "Skills",
+    "local_path": "anthropic_resources/api_docs/managed-agents--skills/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/skills",
+    "capability": "cap--skills",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--tools",
+    "type": "Capability",
+    "label": "Tools",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--tools",
+    "type": "Resource",
+    "label": "Tools",
+    "local_path": "anthropic_resources/api_docs/managed-agents--tools/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/tools",
+    "capability": "cap--tools",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--vaults",
+    "type": "Capability",
+    "label": "Vaults",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--vaults",
+    "type": "Resource",
+    "label": "Authenticate with vaults",
+    "local_path": "anthropic_resources/api_docs/managed-agents--vaults/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/vaults",
+    "capability": "cap--vaults",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--webhooks",
+    "type": "Capability",
+    "label": "Webhooks",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "managed-agents--webhooks",
+    "type": "Resource",
+    "label": "Subscribe to webhooks",
+    "local_path": "anthropic_resources/api_docs/managed-agents--webhooks/content.md",
+    "url": "https://platform.claude.com/docs/en/managed-agents/webhooks",
+    "capability": "cap--webhooks",
+    "section": "Managed Agents",
+    "source": "api_docs"
+  },
+  {
+    "id": "cap--strengthen-guardrails",
+    "type": "Capability",
+    "label": "Strengthen Guardrails",
+    "section": "Test & Evaluate",
+    "source": "api_docs"
+  },
+  {
+    "id": "test-and-evaluate--strengthen-guardrails--handle-streaming-refusals",
+    "type": "Resource",
+    "label": "Streaming refusals",
+    "local_path": "anthropic_resources/api_docs/test-and-evaluate--strengthen-guardrails--handle-streaming-refusals/content.md",
+    "url": "https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/handle-streaming-refusals",
+    "capability": "cap--strengthen-guardrails",
+    "section": "Test & Evaluate",
+    "source": "api_docs"
+  },
+  {
+    "id": "cookbook--capabilities",
+    "type": "Pattern",
+    "label": "Cookbook: Capabilities",
+    "local_path": "anthropic_resources/claude_cookbooks/capabilities",
+    "linked_capability": "cap--overview",
+    "source": "cookbooks"
+  },
+  {
+    "id": "cookbook--claude-agent-sdk",
+    "type": "Pattern",
+    "label": "Cookbook: Claude Agent Sdk",
+    "local_path": "anthropic_resources/claude_cookbooks/claude-agent-sdk",
+    "linked_capability": "cap--agent-skills",
+    "source": "cookbooks"
+  },
+  {
+    "id": "cookbook--coding",
+    "type": "Pattern",
+    "label": "Cookbook: Coding",
+    "local_path": "anthropic_resources/claude_cookbooks/coding",
+    "linked_capability": "cap--overview",
+    "source": "cookbooks"
+  },
+  {
+    "id": "cookbook--extended-thinking",
+    "type": "Pattern",
+    "label": "Cookbook: Extended Thinking",
+    "local_path": "anthropic_resources/claude_cookbooks/extended-thinking",
+    "linked_capability": "cap--extended-thinking",
+    "source": "cookbooks"
+  },
+  {
+    "id": "cookbook--finetuning",
+    "type": "Pattern",
+    "label": "Cookbook: Finetuning",
+    "local_path": "anthropic_resources/claude_cookbooks/finetuning",
+    "linked_capability": "cap--overview",
+    "source": "cookbooks"
+  },
+  {
+    "id": "cookbook--managed-agents",
+    "type": "Pattern",
+    "label": "Cookbook: Managed Agents",
+    "local_path": "anthropic_resources/claude_cookbooks/managed-agents",
+    "linked_capability": "cap--multi-agent",
+    "source": "cookbooks"
+  },
+  {
+    "id": "cookbook--misc",
+    "type": "Pattern",
+    "label": "Cookbook: Misc",
+    "local_path": "anthropic_resources/claude_cookbooks/misc",
+    "linked_capability": "cap--overview",
+    "source": "cookbooks"
+  },
+  {
+    "id": "cookbook--multimodal",
+    "type": "Pattern",
+    "label": "Cookbook: Multimodal",
+    "local_path": "anthropic_resources/claude_cookbooks/multimodal",
+    "linked_capability": "cap--pdf-support",
+    "source": "cookbooks"
+  },
+  {
+    "id": "cookbook--observability",
+    "type": "Pattern",
+    "label": "Cookbook: Observability",
+    "local_path": "anthropic_resources/claude_cookbooks/observability",
+    "linked_capability": "cap--admin-api",
+    "source": "cookbooks"
+  },
+  {
+    "id": "cookbook--patterns",
+    "type": "Pattern",
+    "label": "Cookbook: Patterns",
+    "local_path": "anthropic_resources/claude_cookbooks/patterns",
+    "linked_capability": "cap--multi-agent",
+    "source": "cookbooks"
+  },
+  {
+    "id": "cookbook--skills-notebooks",
+    "type": "Pattern",
+    "label": "Cookbook: Skills Notebooks",
+    "local_path": "anthropic_resources/claude_cookbooks/skills-notebooks",
+    "linked_capability": "cap--skills-guide",
+    "source": "cookbooks"
+  },
+  {
+    "id": "cookbook--third-party",
+    "type": "Pattern",
+    "label": "Cookbook: Third Party",
+    "local_path": "anthropic_resources/claude_cookbooks/third-party",
+    "linked_capability": "cap--overview",
+    "source": "cookbooks"
+  },
+  {
+    "id": "cookbook--tool-evaluation",
+    "type": "Pattern",
+    "label": "Cookbook: Tool Evaluation",
+    "local_path": "anthropic_resources/claude_cookbooks/tool-evaluation",
+    "linked_capability": "cap--overview",
+    "source": "cookbooks"
+  },
+  {
+    "id": "cookbook--tool-use",
+    "type": "Pattern",
+    "label": "Cookbook: Tool Use",
+    "local_path": "anthropic_resources/claude_cookbooks/tool-use",
+    "linked_capability": "cap--tool-use",
+    "source": "cookbooks"
+  },
+  {
+    "id": "repo--ConstitutionalHarmlessnessPaper",
+    "type": "Repo",
+    "label": "ConstitutionalHarmlessnessPaper",
+    "local_path": "anthropic_resources/github_repos/ConstitutionalHarmlessnessPaper",
+    "linked_capabilities": [
+      "cap--intro"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--PySvelte",
+    "type": "Repo",
+    "label": "PySvelte",
+    "local_path": "anthropic_resources/github_repos/PySvelte",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--anthropic-cli",
+    "type": "Repo",
+    "label": "anthropic-cli",
+    "local_path": "anthropic_resources/github_repos/anthropic-cli",
+    "linked_capabilities": [
+      "cap--get-started"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--anthropic-retrieval-demo",
+    "type": "Repo",
+    "label": "anthropic-retrieval-demo",
+    "local_path": "anthropic_resources/github_repos/anthropic-retrieval-demo",
+    "linked_capabilities": [
+      "cap--tool-use"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--anthropic-sdk-csharp",
+    "type": "Repo",
+    "label": "anthropic-sdk-csharp",
+    "local_path": "anthropic_resources/github_repos/anthropic-sdk-csharp",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--anthropic-sdk-go",
+    "type": "Repo",
+    "label": "anthropic-sdk-go",
+    "local_path": "anthropic_resources/github_repos/anthropic-sdk-go",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--anthropic-sdk-java",
+    "type": "Repo",
+    "label": "anthropic-sdk-java",
+    "local_path": "anthropic_resources/github_repos/anthropic-sdk-java",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--anthropic-sdk-php",
+    "type": "Repo",
+    "label": "anthropic-sdk-php",
+    "local_path": "anthropic_resources/github_repos/anthropic-sdk-php",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--anthropic-sdk-python",
+    "type": "Repo",
+    "label": "anthropic-sdk-python",
+    "local_path": "anthropic_resources/github_repos/anthropic-sdk-python",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--anthropic-sdk-ruby",
+    "type": "Repo",
+    "label": "anthropic-sdk-ruby",
+    "local_path": "anthropic_resources/github_repos/anthropic-sdk-ruby",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--anthropic-sdk-typescript",
+    "type": "Repo",
+    "label": "anthropic-sdk-typescript",
+    "local_path": "anthropic_resources/github_repos/anthropic-sdk-typescript",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--anthropic-tokenizer-typescript",
+    "type": "Repo",
+    "label": "anthropic-tokenizer-typescript",
+    "local_path": "anthropic_resources/github_repos/anthropic-tokenizer-typescript",
+    "linked_capabilities": [
+      "cap--token-counting"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--anthropic-tools",
+    "type": "Repo",
+    "label": "anthropic-tools",
+    "local_path": "anthropic_resources/github_repos/anthropic-tools",
+    "linked_capabilities": [
+      "cap--tool-use"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--buffa",
+    "type": "Repo",
+    "label": "buffa",
+    "local_path": "anthropic_resources/github_repos/buffa",
+    "linked_capabilities": [
+      "cap--streaming"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-agent-sdk-demos",
+    "type": "Repo",
+    "label": "claude-agent-sdk-demos",
+    "local_path": "anthropic_resources/github_repos/claude-agent-sdk-demos",
+    "linked_capabilities": [
+      "cap--multi-agent"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-agent-sdk-python",
+    "type": "Repo",
+    "label": "claude-agent-sdk-python",
+    "local_path": "anthropic_resources/github_repos/claude-agent-sdk-python",
+    "linked_capabilities": [
+      "cap--multi-agent",
+      "cap--agent-skills"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-agent-sdk-typescript",
+    "type": "Repo",
+    "label": "claude-agent-sdk-typescript",
+    "local_path": "anthropic_resources/github_repos/claude-agent-sdk-typescript",
+    "linked_capabilities": [
+      "cap--multi-agent",
+      "cap--agent-skills"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-ai-mcp",
+    "type": "Repo",
+    "label": "claude-ai-mcp",
+    "local_path": "anthropic_resources/github_repos/claude-ai-mcp",
+    "linked_capabilities": [
+      "cap--mcp-connector",
+      "cap--remote-mcp-servers"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-code",
+    "type": "Repo",
+    "label": "claude-code",
+    "local_path": "anthropic_resources/github_repos/claude-code",
+    "linked_capabilities": [
+      "cap--skills-guide"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-code-action",
+    "type": "Repo",
+    "label": "claude-code-action",
+    "local_path": "anthropic_resources/github_repos/claude-code-action",
+    "linked_capabilities": [
+      "cap--github"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-code-base-action",
+    "type": "Repo",
+    "label": "claude-code-base-action",
+    "local_path": "anthropic_resources/github_repos/claude-code-base-action",
+    "linked_capabilities": [
+      "cap--github"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-code-monitoring-guide",
+    "type": "Repo",
+    "label": "claude-code-monitoring-guide",
+    "local_path": "anthropic_resources/github_repos/claude-code-monitoring-guide",
+    "linked_capabilities": [
+      "cap--admin-api"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-code-security-review",
+    "type": "Repo",
+    "label": "claude-code-security-review",
+    "local_path": "anthropic_resources/github_repos/claude-code-security-review",
+    "linked_capabilities": [
+      "cap--strengthen-guardrails"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-cookbooks",
+    "type": "Repo",
+    "label": "claude-cookbooks",
+    "local_path": "anthropic_resources/github_repos/claude-cookbooks",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-desktop-buddy",
+    "type": "Repo",
+    "label": "claude-desktop-buddy",
+    "local_path": "anthropic_resources/github_repos/claude-desktop-buddy",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-for-legal",
+    "type": "Repo",
+    "label": "claude-for-legal",
+    "local_path": "anthropic_resources/github_repos/claude-for-legal",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-plugins-official",
+    "type": "Repo",
+    "label": "claude-plugins-official",
+    "local_path": "anthropic_resources/github_repos/claude-plugins-official",
+    "linked_capabilities": [
+      "cap--skills-guide"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claude-quickstarts",
+    "type": "Repo",
+    "label": "claude-quickstarts",
+    "local_path": "anthropic_resources/github_repos/claude-quickstarts",
+    "linked_capabilities": [
+      "cap--get-started"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--claudes-c-compiler",
+    "type": "Repo",
+    "label": "claudes-c-compiler",
+    "local_path": "anthropic_resources/github_repos/claudes-c-compiler",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--connect-rust",
+    "type": "Repo",
+    "label": "connect-rust",
+    "local_path": "anthropic_resources/github_repos/connect-rust",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--courses",
+    "type": "Repo",
+    "label": "courses",
+    "local_path": "anthropic_resources/github_repos/courses",
+    "linked_capabilities": [
+      "cap--get-started"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--cwc-long-running-agents",
+    "type": "Repo",
+    "label": "cwc-long-running-agents",
+    "local_path": "anthropic_resources/github_repos/cwc-long-running-agents",
+    "linked_capabilities": [
+      "cap--multi-agent"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--cwc-workshops",
+    "type": "Repo",
+    "label": "cwc-workshops",
+    "local_path": "anthropic_resources/github_repos/cwc-workshops",
+    "linked_capabilities": [
+      "cap--get-started"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--devcontainer-features",
+    "type": "Repo",
+    "label": "devcontainer-features",
+    "local_path": "anthropic_resources/github_repos/devcontainer-features",
+    "linked_capabilities": [
+      "cap--environments"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--evals",
+    "type": "Repo",
+    "label": "evals",
+    "local_path": "anthropic_resources/github_repos/evals",
+    "linked_capabilities": [
+      "cap--strengthen-guardrails"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--financial-services",
+    "type": "Repo",
+    "label": "financial-services",
+    "local_path": "anthropic_resources/github_repos/financial-services",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--github-mcp-server",
+    "type": "Repo",
+    "label": "github-mcp-server",
+    "local_path": "anthropic_resources/github_repos/github-mcp-server",
+    "linked_capabilities": [
+      "cap--mcp-connector"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--healthcare",
+    "type": "Repo",
+    "label": "healthcare",
+    "local_path": "anthropic_resources/github_repos/healthcare",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--hh-rlhf",
+    "type": "Repo",
+    "label": "hh-rlhf",
+    "local_path": "anthropic_resources/github_repos/hh-rlhf",
+    "linked_capabilities": [
+      "cap--intro"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--knowledge-work-plugins",
+    "type": "Repo",
+    "label": "knowledge-work-plugins",
+    "local_path": "anthropic_resources/github_repos/knowledge-work-plugins",
+    "linked_capabilities": [
+      "cap--skills-guide"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--life-sciences",
+    "type": "Repo",
+    "label": "life-sciences",
+    "local_path": "anthropic_resources/github_repos/life-sciences",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--original_performance_takehome",
+    "type": "Repo",
+    "label": "original_performance_takehome",
+    "local_path": "anthropic_resources/github_repos/original_performance_takehome",
+    "linked_capabilities": [
+      "cap--intro"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--political-neutrality-eval",
+    "type": "Repo",
+    "label": "political-neutrality-eval",
+    "local_path": "anthropic_resources/github_repos/political-neutrality-eval",
+    "linked_capabilities": [
+      "cap--strengthen-guardrails"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--prompt-eng-interactive-tutorial",
+    "type": "Repo",
+    "label": "prompt-eng-interactive-tutorial",
+    "local_path": "anthropic_resources/github_repos/prompt-eng-interactive-tutorial",
+    "linked_capabilities": [
+      "cap--overview"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--skills",
+    "type": "Repo",
+    "label": "skills",
+    "local_path": "anthropic_resources/github_repos/skills",
+    "linked_capabilities": [
+      "cap--skills-guide"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--sleeper-agents-paper",
+    "type": "Repo",
+    "label": "sleeper-agents-paper",
+    "local_path": "anthropic_resources/github_repos/sleeper-agents-paper",
+    "linked_capabilities": [
+      "cap--intro"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "repo--toy-models-of-superposition",
+    "type": "Repo",
+    "label": "toy-models-of-superposition",
+    "local_path": "anthropic_resources/github_repos/toy-models-of-superposition",
+    "linked_capabilities": [
+      "cap--intro"
+    ],
+    "source": "github_repos"
+  },
+  {
+    "id": "course--ai-capabilities-and-limitations",
+    "type": "Course",
+    "label": "AI Capabilities and Limitations",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/AI Capabilities and Limitations",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--ai-fluency-framework-and-foundations",
+    "type": "Course",
+    "label": "AI Fluency Framework and Foundations",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/AI Fluency Framework and Foundations",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--ai-fluency-for-educators",
+    "type": "Course",
+    "label": "AI Fluency for Educators",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/AI Fluency for Educators",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--ai-fluency-for-nonprofits",
+    "type": "Course",
+    "label": "AI Fluency for Nonprofits",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/AI Fluency for Nonprofits",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--ai-fluency-for-small-businesses",
+    "type": "Course",
+    "label": "AI Fluency for Small Businesses",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/AI Fluency for Small Businesses",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--ai-fluency-for-students",
+    "type": "Course",
+    "label": "AI Fluency for Students",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/AI Fluency for Students",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--building-with-the-claude-api",
+    "type": "Course",
+    "label": "Building with the Claude API",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/Building with the Claude API",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--claude-101",
+    "type": "Course",
+    "label": "Claude 101",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/Claude 101",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--claude-code-101",
+    "type": "Course",
+    "label": "Claude Code 101",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/Claude Code 101",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--claude-code-in-action",
+    "type": "Course",
+    "label": "Claude Code in Action",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/Claude Code in Action",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--claude-with-amazon-bedrock",
+    "type": "Course",
+    "label": "Claude with Amazon Bedrock",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/Claude with Amazon Bedrock",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--claude-with-google-cloud-vertex-ai",
+    "type": "Course",
+    "label": "Claude with Google Cloud Vertex AI",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/Claude with Google Cloud Vertex AI",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--introduction-to-agent-skills",
+    "type": "Course",
+    "label": "Introduction to Agent Skills",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/Introduction to Agent Skills",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--introduction-to-claude-cowork",
+    "type": "Course",
+    "label": "Introduction to Claude Cowork",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/Introduction to Claude Cowork",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--introduction-to-model-context-protocol",
+    "type": "Course",
+    "label": "Introduction to Model Context Protocol",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/Introduction to Model Context Protocol",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--introduction-to-subagents",
+    "type": "Course",
+    "label": "Introduction to Subagents",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/Introduction to Subagents",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--mcp-advanced-topics",
+    "type": "Course",
+    "label": "MCP Advanced Topics",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/MCP Advanced Topics",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "course--teaching-ai-fluency",
+    "type": "Course",
+    "label": "Teaching AI Fluency",
+    "local_path": "anthropic_resources/Anthropic Academy Notes/Teaching AI Fluency",
+    "linked_capability": "cap--get-started",
+    "source": "academy"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Api Inference Examples Claude Messages Code Examples_Html",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_api-inference-examples-claude-messages-code-examples_html",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Claude Messages Adaptive Thinking_Html",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_claude-messages-adaptive-thinking_html",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_claude-messages-compaction_html",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Claude Messages Compaction_Html",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_claude-messages-compaction_html",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Claude Messages Extended Thinking_Html",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_claude-messages-extended-thinking_html",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Claude Messages Structured Outputs_Html",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_claude-messages-structured-outputs_html",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_claude-messages-supported-models_html",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Claude Messages Supported Models_Html",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_claude-messages-supported-models_html",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Claude Messages Thinking Differences_Html",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_claude-messages-thinking-differences_html",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Claude Messages Thinking Encryption_Html",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_claude-messages-thinking-encryption_html",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Model Parameters Anthropic Claude Messages Request Response_Html",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_model-parameters-anthropic-claude-messages-request-response_html",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Model Parameters Anthropic Claude Messages Tool Use_Html",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_html",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Model Parameters Anthropic Claude Messages Tool Use_Md",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_model-parameters-anthropic-claude-messages-tool-use_md",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Model Parameters Anthropic Claude Messages_Html",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_model-parameters-anthropic-claude-messages_html",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Model Parameters Anthropic Claude Messages_Md",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_model-parameters-anthropic-claude-messages_md",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Model Parameters Anthropic Claude Text Completion_Html",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_html",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Model Parameters Anthropic Claude Text Completion_Md",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_model-parameters-anthropic-claude-text-completion_md",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_model-parameters-claude_html",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Model Parameters Claude_Html",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_model-parameters-claude_html",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "bedrock--bedrock_latest_userguide_model-parameters-claude_md",
+    "type": "Resource",
+    "label": "Bedrock: Bedrock_Latest_Userguide_Model Parameters Claude_Md",
+    "local_path": "anthropic_resources/bedrock_docs/bedrock_latest_userguide_model-parameters-claude_md",
+    "capability": "cap--claude-in-amazon-bedrock",
+    "source": "bedrock_docs"
+  },
+  {
+    "id": "skill--algorithmic-art",
+    "type": "Skill",
+    "label": "Skill: Algorithmic Art",
+    "local_path": "anthropic_resources/skills/skills/algorithmic-art",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--brand-guidelines",
+    "type": "Skill",
+    "label": "Skill: Brand Guidelines",
+    "local_path": "anthropic_resources/skills/skills/brand-guidelines",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--canvas-design",
+    "type": "Skill",
+    "label": "Skill: Canvas Design",
+    "local_path": "anthropic_resources/skills/skills/canvas-design",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--claude-api",
+    "type": "Skill",
+    "label": "Skill: Claude Api",
+    "local_path": "anthropic_resources/skills/skills/claude-api",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--doc-coauthoring",
+    "type": "Skill",
+    "label": "Skill: Doc Coauthoring",
+    "local_path": "anthropic_resources/skills/skills/doc-coauthoring",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--docx",
+    "type": "Skill",
+    "label": "Skill: Docx",
+    "local_path": "anthropic_resources/skills/skills/docx",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--frontend-design",
+    "type": "Skill",
+    "label": "Skill: Frontend Design",
+    "local_path": "anthropic_resources/skills/skills/frontend-design",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--internal-comms",
+    "type": "Skill",
+    "label": "Skill: Internal Comms",
+    "local_path": "anthropic_resources/skills/skills/internal-comms",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--mcp-builder",
+    "type": "Skill",
+    "label": "Skill: Mcp Builder",
+    "local_path": "anthropic_resources/skills/skills/mcp-builder",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--pdf",
+    "type": "Skill",
+    "label": "Skill: Pdf",
+    "local_path": "anthropic_resources/skills/skills/pdf",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--pptx",
+    "type": "Skill",
+    "label": "Skill: Pptx",
+    "local_path": "anthropic_resources/skills/skills/pptx",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--skill-creator",
+    "type": "Skill",
+    "label": "Skill: Skill Creator",
+    "local_path": "anthropic_resources/skills/skills/skill-creator",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--slack-gif-creator",
+    "type": "Skill",
+    "label": "Skill: Slack Gif Creator",
+    "local_path": "anthropic_resources/skills/skills/slack-gif-creator",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--theme-factory",
+    "type": "Skill",
+    "label": "Skill: Theme Factory",
+    "local_path": "anthropic_resources/skills/skills/theme-factory",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--web-artifacts-builder",
+    "type": "Skill",
+    "label": "Skill: Web Artifacts Builder",
+    "local_path": "anthropic_resources/skills/skills/web-artifacts-builder",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--webapp-testing",
+    "type": "Skill",
+    "label": "Skill: Webapp Testing",
+    "local_path": "anthropic_resources/skills/skills/webapp-testing",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "skill--xlsx",
+    "type": "Skill",
+    "label": "Skill: Xlsx",
+    "local_path": "anthropic_resources/skills/skills/xlsx",
+    "linked_capability": "cap--skills-guide",
+    "source": "skills"
+  },
+  {
+    "id": "tutorial--00-tutorial-how-to",
+    "type": "Tutorial",
+    "label": "00 Tutorial How To",
+    "local_path": "anthropic_resources/prompt_tutorial/00_Tutorial_How-To.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--01-basic-prompt-structure",
+    "type": "Tutorial",
+    "label": "01 Basic Prompt Structure",
+    "local_path": "anthropic_resources/prompt_tutorial/01_Basic_Prompt_Structure.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--02-being-clear-and-direct",
+    "type": "Tutorial",
+    "label": "02 Being Clear and Direct",
+    "local_path": "anthropic_resources/prompt_tutorial/02_Being_Clear_and_Direct.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--03-assigning-roles-role-prompting",
+    "type": "Tutorial",
+    "label": "03 Assigning Roles Role Prompting",
+    "local_path": "anthropic_resources/prompt_tutorial/03_Assigning_Roles_Role_Prompting.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--04-separating-data-and-instructions",
+    "type": "Tutorial",
+    "label": "04 Separating Data and Instructions",
+    "local_path": "anthropic_resources/prompt_tutorial/04_Separating_Data_and_Instructions.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--05-formatting-output-and-speaking-for-claude",
+    "type": "Tutorial",
+    "label": "05 Formatting Output and Speaking for Claude",
+    "local_path": "anthropic_resources/prompt_tutorial/05_Formatting_Output_and_Speaking_for_Claude.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--06-precognition-thinking-step-by-step",
+    "type": "Tutorial",
+    "label": "06 Precognition Thinking Step by Step",
+    "local_path": "anthropic_resources/prompt_tutorial/06_Precognition_Thinking_Step_by_Step.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--07-using-examples--few-shot-prompting",
+    "type": "Tutorial",
+    "label": "07 Using Examples  Few Shot Prompting",
+    "local_path": "anthropic_resources/prompt_tutorial/07_Using_Examples _Few-Shot_Prompting.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--07-using-examples-few-shot-prompting",
+    "type": "Tutorial",
+    "label": "07 Using Examples Few Shot Prompting",
+    "local_path": "anthropic_resources/prompt_tutorial/07_Using_Examples_Few-Shot_Prompting.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--08-avoiding-hallucinations",
+    "type": "Tutorial",
+    "label": "08 Avoiding Hallucinations",
+    "local_path": "anthropic_resources/prompt_tutorial/08_Avoiding_Hallucinations.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--09-complex-prompts-from-scratch",
+    "type": "Tutorial",
+    "label": "09 Complex Prompts from Scratch",
+    "local_path": "anthropic_resources/prompt_tutorial/09_Complex_Prompts_from_Scratch.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--10-1-appendix-chaining-prompts",
+    "type": "Tutorial",
+    "label": "10.1 Appendix Chaining Prompts",
+    "local_path": "anthropic_resources/prompt_tutorial/10.1_Appendix_Chaining Prompts.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--10-2-appendix-tool-use",
+    "type": "Tutorial",
+    "label": "10.2 Appendix Tool Use",
+    "local_path": "anthropic_resources/prompt_tutorial/10.2_Appendix_Tool Use.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--10-3-appendix-search---retrieval",
+    "type": "Tutorial",
+    "label": "10.3 Appendix Search & Retrieval",
+    "local_path": "anthropic_resources/prompt_tutorial/10.3_Appendix_Search & Retrieval.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--10-1-appendix-chaining-prompts",
+    "type": "Tutorial",
+    "label": "10 1 Appendix Chaining Prompts",
+    "local_path": "anthropic_resources/prompt_tutorial/10_1_Appendix_Chaining_Prompts.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--10-2-appendix-tool-use",
+    "type": "Tutorial",
+    "label": "10 2 Appendix Tool Use",
+    "local_path": "anthropic_resources/prompt_tutorial/10_2_Appendix_Tool_Use.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--10-3-appendix-empirical-performance-eval",
+    "type": "Tutorial",
+    "label": "10 3 Appendix Empirical Performance Eval",
+    "local_path": "anthropic_resources/prompt_tutorial/10_3_Appendix_Empirical_Performance_Eval.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--10-3-appendix-empirical-performance-evaluations",
+    "type": "Tutorial",
+    "label": "10 3 Appendix Empirical Performance Evaluations",
+    "local_path": "anthropic_resources/prompt_tutorial/10_3_Appendix_Empirical_Performance_Evaluations.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  },
+  {
+    "id": "tutorial--10-4-appendix-search-and-retrieval",
+    "type": "Tutorial",
+    "label": "10 4 Appendix Search and Retrieval",
+    "local_path": "anthropic_resources/prompt_tutorial/10_4_Appendix_Search_and_Retrieval.ipynb",
+    "linked_capability": "cap--overview",
+    "source": "prompt_tutorial"
+  }
+]
